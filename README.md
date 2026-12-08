@@ -1,2 +1,2 @@
-# Samue
+# Samuel
 Web desain
